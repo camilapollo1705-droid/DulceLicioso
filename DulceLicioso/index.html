@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DulceLicioso - Página Principal</title>
+    <meta name="description"
+        content="DulceLicioso es una pastelería artesanal que realiza productos dulces para acompañar tus mejores momentos.">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.2/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-custom sticky-top" aria-label="Navegación principal">
+            <div class="container">
+                <!-- Logo / Marca -->
+                <a class="navbar-brand" href="index.html">
+                    <i class="bi bi-cake2"></i> Dulce<span>Licioso</span>
+                </a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMain"
+                    aria-controls="navbarMain" aria-expanded="false" aria-label="Abrir menú de navegación">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Links del menú -->
+                <div class="collapse navbar-collapse" id="navbarMain">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="index.html">Inicio</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="pages/productos.html">Productos</a>
+                        </li>
+                        <li class="nav-item ms-lg-3">
+                            <button class="cart-btn" type="button" data-bs-toggle="offcanvas"
+                                data-bs-target="#cartOffcanvas" aria-label="Abrir carrito de compras">
+                                <i class="bi bi-cart3"></i>
+                                <span class="cart-badge" id="cart-badge" style="display:none">0</span>
+                            </button>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <!-- Sección Hero - Portada principal -->
+    <header class="hero">
+        <!-- Imagen de fondo del hero -->
+        <img src="img/hero2.jpg" alt="Mesa con variedad de cupcakes, shots, tartas y tortas artesanales de DulceLicioso"
+            class="hero__bg">
+
+        <!-- Contenido del hero -->
+        <div class="hero__content reveal-scale">
+            <h1 class="hero__title">DulceLicioso</h1>
+            <p class="hero__subtitle">Pastelería artesanal hecha con mucho amor</p>
+            <a href="pages/productos.html" class="hero__btn">Ver Nuestros Productos</a>
+        </div>
+    </header>
+
+    <section class="features" aria-label="Nuestros valores">
+        <div class="container">
+            <h2 class="features__title reveal-up">¿Por qué elegirnos?</h2>
+            <div class="row">
+                <article class="col-md-4 features__item reveal-up">
+                    <div class="feature-icon">
+                        <i class="bi bi-heart-fill" aria-hidden="true"></i>
+                    </div>
+                    <h3>Hecho con Amor</h3>
+                    <p>Cada producto es preparado a mano con dedicación y cariño.</p>
+                </article>
+                <article class="col-md-4 features__item reveal-up">
+                    <div class="feature-icon">
+                        <i class="bi bi-truck" aria-hidden="true"></i>
+                    </div>
+                    <h3>Entrega a Domicilio</h3>
+                    <p>Llevamos a la puerta de tu casa cada producto sin costo (Solo Carabelas).</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de productos destacados -->
+
+    <section class="featured" aria-label="Nuestros productos más pedidos">
+        <div class="container">
+            <h2 class="featured__title reveal-up">Nuestros Favoritos</h2>
+            <div class="row">
+
+                <article class="col-md-6 col-lg-3 reveal-up">
+                    <div class="product-card">
+                        <img src="./img/browniedulcelicioso.jpg" alt="Brownie de chocolate con dulce de leche y merengue"
+                            class="product-card__img" loading="lazy" width="600" height="600">
+                        <div class="product-card__body">
+                            <h3 class="product-card__name">Brownie con dulce de leche, merengue y chocolates</h3>
+                            <p class="product-card__desc">Bizcocho húmedo chocolate y nueces, con capaz de dulce de
+                                leche y merengue con una decoración de chocolates coloridos</p>
+                            <span class="product-card__price">$35.000</span>
+                            
+                        </div>
+                    </div>
+                </article>
+
+                <article class="col-md-6 col-lg-3 reveal-up">
+                    <div class="product-card">
+                        <img src="./img/desayunosdulcelicioso2.jpg"
+                            alt="Desayunos DulceLiciosos, llenos de sabores dulces y salados, super completos."
+                            class="product-card__img" loading="lazy" width="600" height="600">
+                        <div class="product-card__body">
+                            <h3 class="product-card__name">Desayunos personalizados.</h3>
+                            <p class="product-card__desc">Alfores de maicena y marplatences, mini Brownie con frutos
+                                rojos, sandwiches de miga, medialunas, donas y mucho más. ¡Personalizá el tuyo!</p>
+                            <span class="product-card__price">$42.500</span>
+                            
+                        </div>
+                    </div>
+                </article>
+
+                <article class="col-md-6 col-lg-3 reveal-up">
+                    <div class="product-card">
+                        <img src="./img/tortacumpledulcelicioso.jpg" alt="Tortas personalizadas DulceLicioso"
+                            class="product-card__img" loading="lazy" width="600" height="600">
+                        <div class="product-card__body">
+                            <h3 class="product-card__name">Tortas personalizadas</h3>
+                            <p class="product-card__desc">Tortas con bizcochuelos super húmedas con el relleno que a vos
+                                te guste. Consultanos las opciones de relleno que tenemos disponibles y disfruta de una
+                                rica torta para tu festejo.</p>
+                            <span class="product-card__price">$150.000</span>
+                            
+                        </div>
+                    </div>
+                </article>
+            </div>
+
+            <!-- Botón para ver todo el catálogo -->
+            <div class="text-center mt-4">
+                <a href="pages/productos.html" class="hero__btn">Ver Todo el Catálogo</a>
+            </div>
+        </div>
+    </section>
+    <!-- seccion de llamado a la accion -->
+
+    <section class="cta" aria-label="Llamado a la acción">
+        <div class="container">
+            <h2 class="cta__title reveal-up">¿Tenés un evento especial?</h2>
+            <p class="cta__text">Hacemos tortas y mesas dulces personalizadas para cumpleaños, bodas, bautismos y
+                eventos corporativos.</p>
+            <a href="https://wa.me/5492474449972" class="cta__btn">Pedí tu Presupuesto</a>
+        </div>
+    </section>
+
+    <!-- Pie de página (Footer) -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 text-center text-md-start mb-4 mb-md-0">
+                    <h3 class="footer__title"><i class="bi bi-cake2" aria-hidden="true"></i> DulceLicioso</h3>
+                    <p class="footer__text">Desde 2013, nos dedicamos a realizar las mejores creaciones dulces con mucho
+                        amor.</p>
+                </div>
+
+                <div class="col-md-4 text-center mb-4 mb-md-0">
+                    <h3 class="footer__title">Navegación</h3>
+                    <ul class="list-unstyled footer__text">
+                        <li><a href="index.html" class="footer__link">Inicio</a></li>
+                        <li><a href="./pages/productos.html" class="footer__link">Productos</a></li>
+                        <li class="nav-item ms-lg-3">
+                            <button class="cart-btn" type="button" data-bs-toggle="offcanvas"
+                                data-bs-target="#cartOffcanvas" aria-label="Abrir carrito de compras">
+                                <i class="bi bi-cart3"></i>
+                            </button>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="col-md-4 text-center text-md-start">
+                    <h3 class="footer__title">Seguinos</h3>
+                    <div class="footer__social">
+                        <a href="https://www.instagram.com/dulce_licioso/" target="_blank" rel="noopener noreferrer"
+                            aria-label="Seguinos en Instagram">
+                            <i class="bi bi-instagram" aria-hidden="true"></i>
+                        </a>
+                        <a href="https://www.facebook.com/profile.php?id=100057531217476" target="_blank"
+                            rel="noopener noreferrer" aria-label="Seguinos en Facebook">
+                            <i class="bi bi-facebook" aria-hidden="true"></i>
+                        </a>
+                        <a href="https://wa.me/5492474449972" target="_blank" rel="noopener noreferrer"
+                            aria-label="Contactanos por WhatsApp">
+                            <i class="bi bi-whatsapp" aria-hidden="true"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <hr class="footer__divider">
+
+            <!-- Copyright -->
+            <p class="footer__copyright">
+                &copy; 2026 <span class="brand-name">DulceLicioso</span>. Todos los derechos reservados.
+            </p>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const fadeElements = document.querySelectorAll('.fade-in');
+            const observer = new IntersectionObserver(function (entries) {
+                entries.forEach(function (entry) {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                    }
+                });
+            }, { threshold: 0.1 });
+
+            fadeElements.forEach(function (el) {
+                observer.observe(el);
+            });
+        });
+    </script>
+    <div class="offcanvas offcanvas-end cart-offcanvas" tabindex="-1" id="cartOffcanvas" aria-labelledby="cartLabel">
+        <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="cartLabel"><i class="bi bi-cart3"></i> Tu Carrito</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Cerrar carrito"></button>
+        </div>
+        <div class="offcanvas-body p-0">
+            <div id="cart-empty" class="cart-empty">
+                <i class="bi bi-cart-x"></i>
+                <p>Tu carrito está vacío</p>
+                <small>Agregá productos para hacer tu pedido</small>
+            </div>
+            <div id="cart-items"></div>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-footer__total">
+                <span>Total:</span>
+                <span id="cart-total">$0</span>
+            </div>
+            <button id="cart-order-btn" class="cart-footer__btn" data-bs-toggle="modal" data-bs-target="#orderModal"
+                disabled>
+                <i class="bi bi-whatsapp"></i> Hacer Pedido por WhatsApp
+            </button>
+        </div>
+    </div>
+    <div class="modal fade order-modal" id="orderModal" tabindex="-1" aria-labelledby="orderModalLabel"
+        aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="orderModalLabel"><i class="bi bi-bag-check"></i> Confirmar Pedido</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                </div>
+                <div class="modal-body">
+                    <form id="order-form">
+                        <div class="mb-3">
+                            <label for="order-name" class="form-label">Tu nombre *</label>
+                            <input type="text" class="form-control" id="order-name" placeholder="Ej: María González"
+                                required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="order-phone" class="form-label">Teléfono / WhatsApp *</label>
+                            <input type="tel" class="form-control" id="order-phone" placeholder="Ej: 11 2345-6789"
+                                required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="order-date" class="form-label">Fecha de entrega *</label>
+                            <input type="date" class="form-control" id="order-date" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="order-notes" class="form-label">Notas adicionales</label>
+                            <textarea class="form-control" id="order-notes" rows="3"
+                                placeholder="Dedicatoria, alergias, diseño especial..."></textarea>
+                        </div>
+                        <button type="submit" class="cart-footer__btn w-100">
+                            <i class="bi bi-whatsapp"></i> Enviar Pedido por WhatsApp
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="toast-container position-fixed bottom-0 end-0 p-3">
+        <div id="cart-toast" class="toast cart-toast" role="alert" aria-live="assertive" aria-atomic="true">
+            <div class="toast-body" id="cart-toast-body">
+                <i class="bi bi-check-circle"></i> <span></span>
+            </div>
+        </div>
+    </div>
+    <script src="js/animations.js"></script>
+    <script src="js/cart.js"></script>
+</body>
+
+</html>
